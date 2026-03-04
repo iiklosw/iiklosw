@@ -1,16 +1,32 @@
-## Hi there 👋
+## wolski
 
-<!--
-**iiklosw/iiklosw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆
 
-Here are some ideas to get you started:
+📒🤟𝕹𝕺𝕸𝕰
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Emilly thaise dos santos wolski
+⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆v⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆
+
+📒🤟𝕮𝖀𝕽𝕺𝕾
+
+Desenvolvimento de sisteman integrado
+⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆
+
+📒🤟𝖍𝖔𝖇𝖇𝖞
+
+Tocar violao
+⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆⋆༺𓆩☠︎︎𓆪༻⋆
+
+![Uploading image.png…]()
+
+⠀⠀⠀⠀⢀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⣠⠾⠛⠶⣄⢀⣠⣤⠴⢦⡀⠀⠀⠀⠀
+⠀⠀⠀⢠⡿⠉⠉⠉⠛⠶⠶⠖⠒⠒⣾⠋⠀⢀⣀⣙⣯⡁⠀⠀⠀⣿⠀⠀⠀⠀
+⠀⠀⠀⢸⡇⠀⠀⠀⠀⠀⠀⠀⠀⢸⡏⠀⠀⢯⣼⠋⠉⠙⢶⠞⠛⠻⣆⠀⠀⠀
+⠀⠀⠀⢸⣧⠆⠀⠀⠀⠀⠀⠀⠀⠀⠻⣦⣤⡤⢿⡀⠀⢀⣼⣷⠀⠀⣽⠀⠀⠀
+⠀⠀⠀⣼⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠙⢏⡉⠁⣠⡾⣇⠀⠀⠀
+⠀⠀⢰⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠋⠉⠀⢻⡀⠀⠀
+⣀⣠⣼⣧⣤⠀⠀⠀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀⠀⠀⠐⠖⢻⡟⠓⠒
+⠀⠀⠈⣷⣀⡀⠀⠘⠿⠇⠀⠀⠀⢀⣀⣀⠀⠀⠀⠀⠿⠟⠀⠀⠀⠲⣾⠦⢤⠀
+⠀⠀⠋⠙⣧⣀⡀⠀⠀⠀⠀⠀⠀⠘⠦⠼⠃⠀⠀⠀⠀⠀⠀⠀⢤⣼⣏⠀⠀⠀
+⠀⠀⢀⠴⠚⠻⢧⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⠞⠉⠉⠓⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠶⠶⠶⣶⣤⣴⡶⠶⠶⠟⠛⠉⠀⠀⠀⠀⠀⠀⠀
